@@ -3,3 +3,11 @@ fetch('https://fakestoreapi.com/products')
 .then(data => {
 	console.log(data)
 })
+
+let clic = document.querySelectorAll(card)
+
+clic.addEventListener("click",()=>{})
+
+
+
+

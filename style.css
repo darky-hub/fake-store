@@ -254,6 +254,10 @@ a{
     background-color: #C7CCB8;
 }
 
+.bg-A{
+    background-color: #a77d9c50;
+}
+
 .bg-grey{
     
     background-color: #b9bea5;
@@ -270,13 +274,43 @@ a{
 
 /*button*/
 
-.btn-projet {
-    padding: 16px 32px;
-    display: inline-block;
-    color: white;
-    background-color: #292f36;
-}
-
 .opacity{
     opacity: 60%;
+}
+
+
+/*bouton et cards*/
+.btn {
+  display: inline-block;
+  /*display: block -> Passe à la ligne et occupe toute la largeur disponible par défaut.
+    display: inline	-> Reste dans le texte, ne permet pas de définir librement largeur et hauteur.
+    display: inline-block	-> Reste sur la ligne, mais accepte une largeur, une hauteur et des marges verticales.
+  */
+  background-color: var(
+    --primary-color
+  ); /*Permet de modifier en une seule fois la couleur*/
+  color: #fff;
+  padding: 16px 32px;
+  border-radius: 8px;
+}
+
+.card img {
+  width: 100%;
+  height: 250px;
+  display: block; /*permet de supprimer le petit espace résiduel sous l'image, de faire commencer l'élément suivant sur une nouvelle ligne*/
+  object-fit: cover; /*Permet à l'image de remplir entièrement son cadre sans être déformée*/
+  object-position: center; /*Permet de choisir quelle partie de l'image reste visible lorsque celle-ci est recadrée. cela concerne le positionnement de l'image à l'intérieur de son cadre*/
+}
+
+.card {
+  background-color: #f0f0f0;
+  width: 360px;
+  padding: 8px;
+  box-shadow: 0 0 32 #00000050;
+  border-radius: 16px;
+  margin-top: 64px;
+}
+
+.fit{
+    object-fit: cover;
 }
