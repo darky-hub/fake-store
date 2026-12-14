@@ -1,0 +1,282 @@
+/*RESET*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+a{
+    color: black;
+}
+
+:root{
+    --primary:rgb(212, 114, 114);
+    --secondary:rgb(154, 161, 198);
+    --Gap: gap:16px;
+}
+
+/* padding margin*/
+
+.pd12 {
+    padding: 12px;
+}
+
+.pd20{
+    padding: 20px;
+}
+
+.pdl{
+    padding-left: 20px;
+}
+
+.pdr{
+    padding-right: 20px;
+}
+
+.pdb{
+    padding-bottom: 20px;
+}
+
+.pdt{
+    padding-top: 20px;
+}
+
+.pdt35{
+    padding-top: 35px;
+}
+
+
+
+/*margin*/
+
+.mg12 {
+    margin: 12px;
+}
+
+.mg20{
+    margin: 20px;
+}
+
+.mgl{
+    margin-left: 20px;
+}
+
+.mgr{
+    margin-right: 20px;
+}
+
+.mgb{
+    margin-bottom: 20px;
+}
+
+.mgt{
+    margin-top: 20px;
+}
+
+.mgt25{
+    margin-top: 25px;
+}
+
+
+
+/*image et mise en page*/
+
+.w23{
+    width: 23%;
+}
+
+.w48{
+    width: 48%;
+}
+
+.w30{
+    width: 30%;
+}
+
+.w100{
+    width: 100%;
+}
+
+.h250{
+    height: 250px;}
+
+
+.h350{
+    height: 350px;}
+
+.bgh{
+    background-size: cover;
+}
+
+.vh90{
+ height: 90vh;
+}
+
+.bd{
+    border-radius: 24px;
+}
+
+.bdL{
+     border: 1px solid #B66D0D ;
+    padding: 12px;
+}
+/*flexbox*/ 
+
+.flex{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.gap20{
+    gap: 20px;
+}
+
+.btw{
+    justify-content: space-between;
+}
+
+.evenly{
+    justify-content: space-evenly;
+}
+.alignc{
+ align-items: center;
+}
+.alignE{
+    align-items: end;
+}
+.around{
+    justify-content: space-around;
+}
+
+.end{
+    justify-content: flex-end;
+}
+
+
+/*Container*/ 
+
+.container{
+    max-width:1000px;
+    margin-left:auto;
+    margin-right:auto; 
+}
+
+
+.w30{
+    width: 30%;
+}
+
+/*texte */
+.jim{
+  font-family: "Jim Nightshade", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+.beau {
+  font-family: "Beau Rivage", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.hachi{
+  font-family: "Hachi Maru Pop", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.FT11{
+    font-size: 11px;
+}
+
+.FT17{
+    font-size: 17px;
+}
+
+.fit{
+ object-fit: cover;
+}
+
+.FT22{
+    font-size: 22px;
+}
+
+.FT30{
+    font-size: 30px;
+}
+
+.font90{
+    font-size: 90px;
+}
+.textAL{
+    text-align:left;
+}
+
+.textAC{
+    text-align: center;
+}
+
+.textAR{
+    text-align: right;
+}
+
+
+/*Color/background*/
+
+.black{
+    color: black;
+}
+
+.white{
+    color: whitesmoke;
+}
+
+.bg-black{
+    background-color: black;
+}
+
+.bg-white{
+    background-color: whitesmoke;
+}
+
+.bg-hero{
+    background-image: url(asset/vector-hands-taking-photos_53876-18034.jpg);
+}
+
+.bg-Vlight{
+    background-color: #EDEEE7;
+}
+.bg-light{
+    background-color: #DADDD0;
+}
+.bg-Lgrey{
+    background-color: #C7CCB8;
+}
+
+.bg-grey{
+    
+    background-color: #b9bea5;
+}
+.bg-VLdark{
+    background-color: #A5AA88;
+}
+.bg-Ldark{
+    background-color: #939970;
+}
+.bg-dark{
+    background-color: #7C825E;
+}
+
+/*button*/
+
+.btn-projet {
+    padding: 16px 32px;
+    display: inline-block;
+    color: white;
+    background-color: #292f36;
+}
+
+.opacity{
+    opacity: 60%;
+}
